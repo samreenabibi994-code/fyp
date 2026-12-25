@@ -2,4 +2,6 @@
 .my_pgpass
 
 /mysite/__pycache__
-/polls/__pycache__
+/polls/__pycache__/
+*.pyc
+
